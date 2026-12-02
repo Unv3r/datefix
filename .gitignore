@@ -1,0 +1,12 @@
+# geri alma kayitlari (kisisel dosya yollari icerir)
+kayitlar/
+
+# Android derleme ciktilari ve imza anahtari
+android/build/
+android/*.apk
+android/*.idsig
+*.keystore
+*.jks
+
+# adb (ayri indirilir)
+platform-tools/
